@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191C21" />
+      <stop offset="50%" stop-color="#111317" />
+      <stop offset="100%" stop-color="#090A0C" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23272E" />
+      <stop offset="100%" stop-color="#191C21" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="380" fill="url(#cfBg)" />
+
+  <!-- Grid lines -->
+  <g stroke="#343A40" stroke-width="0.5" opacity="0.35">
+    <line x1="0" y1="50" x2="600" y2="50" />
+    <line x1="0" y1="120" x2="600" y2="120" />
+    <line x1="0" y1="190" x2="600" y2="190" />
+    <line x1="0" y1="260" x2="600" y2="260" />
+    <line x1="0" y1="330" x2="600" y2="330" />
+    <line x1="100" y1="0" x2="100" y2="380" />
+    <line x1="200" y1="0" x2="200" y2="380" />
+    <line x1="300" y1="0" x2="300" y2="380" />
+    <line x1="400" y1="0" x2="400" y2="380" />
+    <line x1="500" y1="0" x2="500" y2="380" />
+  </g>
+
+  <!-- App Window Container -->
+  <g transform="translate(45, 35)">
+    <!-- Window Frame -->
+    <rect width="510" height="310" rx="12" fill="#14171C" stroke="#343A40" stroke-width="1.2" />
+
+    <!-- Top Window Bar -->
+    <rect width="510" height="36" rx="12" fill="#191C21" />
+    <rect y="24" width="510" height="12" fill="#191C21" />
+    <line x1="0" y1="36" x2="510" y2="36" stroke="#343A40" stroke-width="1" />
+
+    <!-- Window Dots -->
+    <circle cx="20" cy="18" r="4.5" fill="#EF4444" />
+    <circle cx="34" cy="18" r="4.5" fill="#F59E0B" />
+    <circle cx="48" cy="18" r="4.5" fill="#10B981" />
+
+    <text x="75" y="22" fill="#D1D5DB" font-size="11" font-family="monospace" font-weight="500">civicfix.app • Citizen Complaint &amp; Infrastructure Portal</text>
+
+    <!-- Role Switcher Pill -->
+    <rect x="385" y="10" width="110" height="17" rx="8" fill="#090A0C" stroke="#343A40" stroke-width="0.8" />
+    <text x="440" y="22" fill="#D1D5DB" font-size="9" font-family="monospace" text-anchor="middle">Citizen | Staff | Admin</text>
+
+    <!-- Left Column: Incident Report & GPS Map -->
+    <g transform="translate(18, 50)">
+      <!-- Leaflet Geo Map representation -->
+      <rect width="230" height="135" rx="8" fill="#090A0C" stroke="#343A40" stroke-width="1" />
+      
+      <!-- Simulated map streets & zones -->
+      <path d="M 10 30 Q 80 40 140 10 T 220 50" fill="none" stroke="#23272E" stroke-width="6" />
+      <path d="M 50 135 L 70 80 L 180 60 L 210 10" fill="none" stroke="#23272E" stroke-width="5" />
+      <path d="M 30 100 Q 110 90 200 120" fill="none" stroke="#343A40" stroke-width="3" />
+      
+      <!-- Geo-tag Pin 1 (Active Issue) -->
+      <circle cx="110" cy="70" r="12" fill="#EF4444" opacity="0.2" />
+      <circle cx="110" cy="70" r="5" fill="#EF4444" />
+      <rect x="95" y="44" width="70" height="16" rx="4" fill="#191C21" stroke="#343A40" />
+      <text x="130" y="55" fill="#F9FAFB" font-size="8" font-family="sans-serif" text-anchor="middle">#CF-1042 Active</text>
+
+      <!-- Geo-tag Pin 2 (Resolved) -->
+      <circle cx="170" cy="100" r="10" fill="#10B981" opacity="0.2" />
+      <circle cx="170" cy="100" r="4" fill="#10B981" />
+      <rect x="155" y="78" width="60" height="15" rx="4" fill="#191C21" stroke="#343A40" />
+      <text x="185" y="89" fill="#10B981" font-size="7.5" font-family="sans-serif" text-anchor="middle">#CF-1039 Solved</text>
+
+      <!-- Bottom Map Pill -->
+      <rect x="8" y="110" width="105" height="18" rx="4" fill="#191C21" stroke="#343A40" opacity="0.9" />
+      <text x="60" y="122" fill="#9CA3AF" font-size="8" font-family="monospace" text-anchor="middle">Leaflet GPS Coords</text>
+
+      <!-- Photo Evidence & Upload Box (Bottom Left) -->
+      <g transform="translate(0, 145)">
+        <rect width="230" height="95" rx="8" fill="url(#cardGrad)" stroke="#343A40" stroke-width="1" />
+        <text x="14" y="20" fill="#9CA3AF" font-size="9.5" font-family="monospace">RESOLUTION EVIDENCE (RLS)</text>
+
+        <!-- Before / After Photo Boxes -->
+        <rect x="14" y="30" width="95" height="52" rx="4" fill="#090A0C" stroke="#343A40" />
+        <text x="61" y="52" fill="#858B96" font-size="8" font-family="monospace" text-anchor="middle">BEFORE PHOTO</text>
+        <text x="61" y="65" fill="#EF4444" font-size="8" font-family="sans-serif" text-anchor="middle">Pothole Reported</text>
+
+        <rect x="120" y="30" width="95" height="52" rx="4" fill="#090A0C" stroke="#343A40" />
+        <text x="167" y="52" fill="#858B96" font-size="8" font-family="monospace" text-anchor="middle">AFTER PROOF</text>
+        <text x="167" y="65" fill="#10B981" font-size="8" font-family="sans-serif" text-anchor="middle">Repaired &amp; Closed</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Municipal SLA Analytics & Ticket Triage -->
+    <g transform="translate(262, 50)">
+      <!-- Admin Analytics Card -->
+      <rect width="230" height="115" rx="8" fill="url(#cardGrad)" stroke="#343A40" stroke-width="1" />
+      <text x="14" y="20" fill="#9CA3AF" font-size="9.5" font-family="monospace">CIVIC HEALTH &amp; SLA METRICS</text>
+
+      <!-- KPI 1 -->
+      <g transform="translate(14, 32)">
+        <rect width="96" height="42" rx="6" fill="#090A0C" stroke="#343A40" />
+        <text x="10" y="18" fill="#858B96" font-size="8.5" font-family="sans-serif">Resolved</text>
+        <text x="10" y="34" fill="#F9FAFB" font-size="14" font-family="monospace" font-weight="bold">92.4%</text>
+        <text x="62" y="32" fill="#10B981" font-size="8.5" font-family="monospace">+4.2%</text>
+      </g>
+
+      <!-- KPI 2 -->
+      <g transform="translate(120, 32)">
+        <rect width="96" height="42" rx="6" fill="#090A0C" stroke="#343A40" />
+        <text x="10" y="18" fill="#858B96" font-size="8.5" font-family="sans-serif">Avg SLA Time</text>
+        <text x="10" y="34" fill="#D1D5DB" font-size="14" font-family="monospace" font-weight="bold">18.5h</text>
+        <text x="65" y="32" fill="#10B981" font-size="8.5" font-family="monospace">-6h</text>
+      </g>
+
+      <!-- Department Bar Chart -->
+      <g transform="translate(14, 82)">
+        <text x="0" y="12" fill="#858B96" font-size="8" font-family="monospace">Roads</text>
+        <rect x="40" y="5" width="120" height="8" rx="2" fill="#090A0C" />
+        <rect x="40" y="5" width="95" height="8" rx="2" fill="#D1D5DB" />
+
+        <text x="0" y="25" fill="#858B96" font-size="8" font-family="monospace">Sanitation</text>
+        <rect x="40" y="18" width="120" height="8" rx="2" fill="#090A0C" />
+        <rect x="40" y="18" width="110" height="8" rx="2" fill="#9CA3AF" />
+      </g>
+
+      <!-- Recent Ticket Dispatch Queue (Bottom Right) -->
+      <g transform="translate(0, 125)">
+        <rect width="230" height="115" rx="8" fill="url(#cardGrad)" stroke="#343A40" stroke-width="1" />
+        <text x="14" y="20" fill="#9CA3AF" font-size="9.5" font-family="monospace">FIELD DISPATCH QUEUE</text>
+
+        <!-- Ticket 1 -->
+        <rect x="12" y="28" width="206" height="36" rx="6" fill="#090A0C" stroke="#343A40" />
+        <circle cx="24" cy="46" r="4" fill="#F59E0B" />
+        <text x="34" y="42" fill="#F9FAFB" font-size="9" font-family="sans-serif" font-weight="600">Water Pipeline Leak</text>
+        <text x="34" y="54" fill="#858B96" font-size="8" font-family="monospace">Ward 12 • Dispatched</text>
+        <rect x="155" y="37" width="55" height="16" rx="3" fill="#191C21" />
+        <text x="182" y="48" fill="#F59E0B" font-size="8" font-family="monospace" text-anchor="middle">In Progress</text>
+
+        <!-- Ticket 2 -->
+        <rect x="12" y="70" width="206" height="36" rx="6" fill="#090A0C" stroke="#343A40" />
+        <circle cx="24" cy="88" r="4" fill="#10B981" />
+        <text x="34" y="84" fill="#F9FAFB" font-size="9" font-family="sans-serif" font-weight="600">Streetlight Failure</text>
+        <text x="34" y="96" fill="#858B96" font-size="8" font-family="monospace">Ward 04 • Verified</text>
+        <rect x="155" y="79" width="55" height="16" rx="3" fill="#191C21" />
+        <text x="182" y="90" fill="#10B981" font-size="8" font-family="monospace" text-anchor="middle">Resolved</text>
+      </g>
+    </g>
+  </g>
+</svg>
+

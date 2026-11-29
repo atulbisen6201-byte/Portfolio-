@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ev-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0C" />
+      <stop offset="50%" stop-color="#0F141C" />
+      <stop offset="100%" stop-color="#191C21" />
+    </linearGradient>
+    <linearGradient id="ev-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E232B" />
+      <stop offset="100%" stop-color="#14181F" />
+    </linearGradient>
+    <linearGradient id="ev-route" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <pattern id="ev-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-width="0.5" stroke-opacity="0.04" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#ev-bg)" />
+  <rect width="800" height="500" fill="url(#ev-grid)" />
+
+  <!-- Main Window Frame -->
+  <rect x="40" y="30" width="720" height="440" rx="14" fill="#0D0F12" stroke="#343A40" stroke-width="1.5" />
+  
+  <!-- Header Bar -->
+  <rect x="40" y="30" width="720" height="44" rx="14" fill="#191C21" />
+  <rect x="40" y="60" width="720" height="14" fill="#191C21" />
+  <line x1="40" y1="74" x2="760" y2="74" stroke="#343A40" stroke-width="1" />
+
+  <!-- Window Dots -->
+  <circle cx="65" cy="52" r="5" fill="#EF4444" opacity="0.8" />
+  <circle cx="82" cy="52" r="5" fill="#F59E0B" opacity="0.8" />
+  <circle cx="99" cy="52" r="5" fill="#10B981" opacity="0.8" />
+
+  <text x="400" y="56" fill="#858B96" font-family="monospace" font-size="12" text-anchor="middle">
+    EV SmartNav • AI-Based EV Navigation &amp; Charging Station Discovery
+  </text>
+
+  <!-- Left Navigation / Route Planning Panel -->
+  <rect x="58" y="88" width="220" height="368" rx="8" fill="url(#ev-card)" stroke="#343A40" stroke-width="1" />
+  <text x="75" y="115" fill="#F9FAFB" font-family="sans-serif" font-size="12" font-weight="bold">AI Route Planner</text>
+  <text x="75" y="132" fill="#858B96" font-family="monospace" font-size="10">React.js • PostgreSQL</text>
+
+  <!-- Route From/To Inputs -->
+  <rect x="75" y="148" width="186" height="34" rx="6" fill="#090A0C" stroke="#343A40" stroke-width="1" />
+  <circle cx="90" cy="165" r="4" fill="#34D399" />
+  <text x="105" y="170" fill="#F9FAFB" font-family="sans-serif" font-size="11">Current Location (92%)</text>
+
+  <rect x="75" y="190" width="186" height="34" rx="6" fill="#090A0C" stroke="#343A40" stroke-width="1" />
+  <circle cx="90" cy="207" r="4" fill="#EF4444" />
+  <text x="105" y="212" fill="#F9FAFB" font-family="sans-serif" font-size="11">Destination Terminal</text>
+
+  <!-- Battery & AI Range Optimization -->
+  <rect x="75" y="236" width="186" height="85" rx="6" fill="#14171C" stroke="#23272E" stroke-width="1" />
+  <text x="88" y="258" fill="#858B96" font-family="sans-serif" font-size="10">ESTIMATED EV RANGE</text>
+  <text x="88" y="284" fill="#38BDF8" font-family="monospace" font-size="20" font-weight="bold">342 km</text>
+  <text x="88" y="306" fill="#34D399" font-family="sans-serif" font-size="10">⚡ AI Optimized Route</text>
+
+  <!-- Nearby Charging Stations List -->
+  <text x="75" y="342" fill="#F9FAFB" font-family="sans-serif" font-size="11" font-weight="600">Discovered Chargers</text>
+  <rect x="75" y="352" width="186" height="42" rx="5" fill="#090A0C" stroke="#343A40" stroke-width="0.8" />
+  <text x="85" y="370" fill="#D1D5DB" font-family="sans-serif" font-size="10" font-weight="bold">Supercharge Hub #4</text>
+  <text x="85" y="384" fill="#858B96" font-family="sans-serif" font-size="9">2.4 km • 150kW DC Fast</text>
+
+  <rect x="75" y="400" width="186" height="42" rx="5" fill="#090A0C" stroke="#343A40" stroke-width="0.8" />
+  <text x="85" y="418" fill="#D1D5DB" font-family="sans-serif" font-size="10" font-weight="bold">VoltPoint Station</text>
+  <text x="85" y="432" fill="#858B96" font-family="sans-serif" font-size="9">5.8 km • 60kW Available</text>
+
+  <!-- Center Map & Telemetry Interface -->
+  <rect x="292" y="88" width="452" height="268" rx="8" fill="#090A0C" stroke="#343A40" stroke-width="1" />
+  
+  <!-- Map Roads Graphic -->
+  <path d="M 310 320 Q 380 280 440 250 T 560 170 T 710 140" fill="none" stroke="#23272E" stroke-width="22" stroke-linecap="round" />
+  <path d="M 310 320 Q 380 280 440 250 T 560 170 T 710 140" fill="none" stroke="url(#ev-route)" stroke-width="4" stroke-dasharray="8 6" />
+
+  <!-- Crossing Roads -->
+  <path d="M 400 340 L 480 120" fill="none" stroke="#1A1E26" stroke-width="12" />
+  <path d="M 540 330 L 620 100" fill="none" stroke="#1A1E26" stroke-width="12" />
+
+  <!-- Charging Station Pins -->
+  <circle cx="440" cy="250" r="14" fill="#38BDF8" fill-opacity="0.2" />
+  <circle cx="440" cy="250" r="6" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="440" y="278" fill="#D1D5DB" font-family="monospace" font-size="9" text-anchor="middle">150kW DC</text>
+
+  <circle cx="560" cy="170" r="14" fill="#34D399" fill-opacity="0.2" />
+  <circle cx="560" cy="170" r="6" fill="#34D399" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="560" y="198" fill="#D1D5DB" font-family="monospace" font-size="9" text-anchor="middle">Supercharger</text>
+
+  <!-- Current EV Car Marker -->
+  <circle cx="340" cy="305" r="7" fill="#F9FAFB" stroke="#34D399" stroke-width="2.5" />
+
+  <!-- Bottom Telemetry Cards -->
+  <rect x="292" y="368" width="142" height="88" rx="8" fill="url(#ev-card)" stroke="#343A40" stroke-width="1" />
+  <text x="306" y="392" fill="#858B96" font-family="sans-serif" font-size="10">POSTGRESQL SYNC</text>
+  <text x="306" y="418" fill="#F9FAFB" font-family="monospace" font-size="18" font-weight="bold">128 ms</text>
+  <text x="306" y="438" fill="#34D399" font-family="sans-serif" font-size="10">GeoSpatial Index</text>
+
+  <rect x="446" y="368" width="142" height="88" rx="8" fill="url(#ev-card)" stroke="#343A40" stroke-width="1" />
+  <text x="460" y="392" fill="#858B96" font-family="sans-serif" font-size="10">STATIONS LOGGED</text>
+  <text x="460" y="418" fill="#F9FAFB" font-family="monospace" font-size="18" font-weight="bold">2,840+</text>
+  <text x="460" y="438" fill="#38BDF8" font-family="sans-serif" font-size="10">State-wide Grid</text>
+
+  <rect x="600" y="368" width="144" height="88" rx="8" fill="url(#ev-card)" stroke="#343A40" stroke-width="1" />
+  <text x="614" y="392" fill="#858B96" font-family="sans-serif" font-size="10">ALGORITHM</text>
+  <text x="614" y="418" fill="#F9FAFB" font-family="monospace" font-size="18" font-weight="bold">AI Routing</text>
+  <text x="614" y="438" fill="#A78BFA" font-family="sans-serif" font-size="10">Dynamic Dijkstra</text>
+</svg>
+

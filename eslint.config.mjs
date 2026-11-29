@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored minified/skill scripts outside active app bundle:
+    "public/libs/**",
+    "src/libs/tubes1.js",
+    ".agents/**",
   ]),
 ]);
 

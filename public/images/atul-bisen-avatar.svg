@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient Circle Glow: Platinum Silver -->
+    <radialGradient id="avatarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D1D5DB" stop-opacity="0.25" />
+      <stop offset="45%" stop-color="#9CA3AF" stop-opacity="0.15" />
+      <stop offset="70%" stop-color="#343A40" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#090A0C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23272E" />
+      <stop offset="50%" stop-color="#191C21" />
+      <stop offset="100%" stop-color="#090A0C" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5B289" />
+      <stop offset="100%" stop-color="#CA936A" />
+    </linearGradient>
+    <linearGradient id="laptopGlow" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#D1D5DB" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#090A0C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Ambient Glow -->
+  <circle cx="250" cy="220" r="210" fill="url(#avatarGlow)" />
+
+  <!-- Grid accent dots -->
+  <g fill="#9CA3AF" opacity="0.4">
+    <circle cx="410" cy="80" r="2" />
+    <circle cx="430" cy="80" r="2" />
+    <circle cx="450" cy="80" r="2" />
+    <circle cx="410" cy="100" r="2" />
+    <circle cx="430" cy="100" r="2" />
+    <circle cx="450" cy="100" r="2" />
+    <circle cx="410" cy="120" r="2" />
+    <circle cx="430" cy="120" r="2" />
+    <circle cx="450" cy="120" r="2" />
+  </g>
+
+  <!-- Shoulders & Hoodie -->
+  <path d="M 100 480 Q 140 330 250 330 Q 360 330 400 480 Z" fill="url(#hoodieGrad)" stroke="#343A40" stroke-width="1.5" />
+  <!-- Inner hoodie collar / zipper -->
+  <path d="M 225 335 L 250 395 L 275 335 Z" fill="#111317" stroke="#343A40" stroke-width="1" />
+  <line x1="250" y1="395" x2="250" y2="480" stroke="#343A40" stroke-width="2" />
+
+  <!-- Neck -->
+  <rect x="225" y="275" width="50" height="65" rx="10" fill="url(#skinGrad)" />
+  <path d="M 225 320 Q 250 340 275 320 Z" fill="#B27F58" opacity="0.4" />
+
+  <!-- Head Base -->
+  <path d="M 195 210 C 195 150, 305 150, 305 210 C 305 270, 280 295, 250 295 C 220 295, 195 270, 195 210 Z" fill="url(#skinGrad)" />
+
+  <!-- Ears -->
+  <ellipse cx="193" cy="220" rx="9" ry="14" fill="#CA936A" />
+  <ellipse cx="307" cy="220" rx="9" ry="14" fill="#CA936A" />
+
+  <!-- Modern Hair -->
+  <path d="M 190 200 C 185 140, 220 120, 250 120 C 290 120, 320 145, 310 200 C 300 160, 285 145, 250 145 C 220 145, 205 165, 190 200 Z" fill="#1C1826" />
+  <path d="M 205 150 Q 250 125 295 145 C 310 160, 290 135, 250 130 C 220 130, 205 145, 205 150 Z" fill="#2E283E" />
+
+  <!-- Eyebrows -->
+  <path d="M 215 195 Q 230 190 240 196" stroke="#1C1826" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M 260 196 Q 270 190 285 195" stroke="#1C1826" stroke-width="3" stroke-linecap="round" fill="none" />
+
+  <!-- Stylish Glasses -->
+  <rect x="210" y="202" width="32" height="22" rx="6" fill="#191C21" fill-opacity="0.5" stroke="#D1D5DB" stroke-width="2.5" />
+  <rect x="258" y="202" width="32" height="22" rx="6" fill="#191C21" fill-opacity="0.5" stroke="#D1D5DB" stroke-width="2.5" />
+  <path d="M 242 211 L 258 211" stroke="#D1D5DB" stroke-width="2.5" />
+  <line x1="210" y1="210" x2="195" y2="208" stroke="#D1D5DB" stroke-width="2" />
+  <line x1="290" y1="210" x2="305" y2="208" stroke="#D1D5DB" stroke-width="2" />
+
+  <!-- Eyes behind glasses -->
+  <circle cx="226" cy="213" r="3.5" fill="#1E1B2E" />
+  <circle cx="274" cy="213" r="3.5" fill="#1E1B2E" />
+  <circle cx="227" cy="212" r="1" fill="#FFF" />
+  <circle cx="275" cy="212" r="1" fill="#FFF" />
+
+  <!-- Nose -->
+  <path d="M 250 216 L 250 236 L 256 238" stroke="#B27F58" stroke-width="2" stroke-linecap="round" fill="none" />
+
+  <!-- Confident Smile & Trimmed Beard/Stubble -->
+  <path d="M 238 257 Q 250 266 262 257" stroke="#925E3B" stroke-width="2.5" stroke-linecap="round" fill="none" />
+  <path d="M 230 250 C 235 280, 265 280, 270 250 C 270 275, 230 275, 230 250 Z" fill="#2E283E" opacity="0.35" />
+
+  <!-- Laptop Surface in front -->
+  <path d="M 160 450 L 340 450 L 360 485 L 140 485 Z" fill="#191C21" stroke="#343A40" stroke-width="1.5" />
+  <ellipse cx="250" cy="466" rx="20" ry="10" fill="#9CA3AF" opacity="0.4" />
+  <path d="M 240 466 L 260 466" stroke="#D1D5DB" stroke-width="2" stroke-linecap="round" />
+</svg>
+
