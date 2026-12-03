@@ -92,11 +92,11 @@ export default function Experience() {
               />
               <div className="relative aspect-[4/3] w-full bg-[#151112] overflow-hidden">
                 <Image
-                  src="/images/developer-workspace.jpg"
+                  src="/images/developer-workspace-dual.jpg"
                   alt="Atul Bisen developer workspace with dual monitors and coding setup"
                   fill
                   sizes="(max-width: 640px) 272px, 320px"
-                  className="object-cover object-[50%_55%]"
+                  className="object-cover object-[8%_50%]"
                 />
               </div>
               <p className="type-meta text-[#171512]/85 mt-3 px-1">

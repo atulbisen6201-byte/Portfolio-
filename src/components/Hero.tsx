@@ -347,9 +347,6 @@ export default function Hero() {
                       : ""
                   }`}
                 />
-                <div className="absolute bottom-2.5 right-2.5 sm:bottom-3.5 sm:right-3.5 max-w-[calc(100%-1.25rem)] bg-[var(--btn-primary-bg)] text-[var(--btn-primary-text)] px-2.5 sm:px-3 py-1.5 font-mono text-[9.5px] min-[390px]:text-[10.5px] sm:text-[0.6875rem] font-medium uppercase leading-tight tracking-[0.06em] min-[390px]:tracking-[0.11em] sm:tracking-[0.15em] text-right shadow-sm">
-                  B.Tech CSE (Data Science) · 7.89 CGPA
-                </div>
               </div>
             </div>
           </motion.div>
