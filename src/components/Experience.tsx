@@ -90,13 +90,13 @@ export default function Experience() {
                 aria-hidden="true"
                 className="absolute -bottom-2.5 right-6 w-14 h-5 bg-[var(--accent)]/60 -rotate-6 shadow-xs"
               />
-              <div className="relative aspect-[4/3] w-full bg-[#151112] overflow-hidden">
+              <div className="relative aspect-video w-full bg-[#151112] overflow-hidden">
                 <Image
-                  src="/images/developer-workspace-dual.jpg"
+                  src="/images/developer-workspace-desk.jpg"
                   alt="Atul Bisen developer workspace with dual monitors and coding setup"
                   fill
                   sizes="(max-width: 640px) 272px, 320px"
-                  className="object-cover object-[8%_50%]"
+                  className="object-contain object-center"
                 />
               </div>
               <p className="type-meta text-[#171512]/85 mt-3 px-1">
